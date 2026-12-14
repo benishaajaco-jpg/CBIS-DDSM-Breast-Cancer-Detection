@@ -151,8 +151,6 @@ Generated result figures are organized in the `results/` directory when saved by
 
 The source code, model implementations, preprocessing procedures, and evaluation scripts are available in this GitHub repository.
 
-**GitHub Repository:** [Insert your GitHub repository URL]
-
 ## 14. License
 
 This project is intended for academic and research purposes.
