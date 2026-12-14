@@ -1,4 +1,4 @@
-﻿# An End-to-End Deep Learning Framework for Precision Breast Cancer Detection
+﻿# EECF-UNet and DALNN: An End-to-End Framework for Pectoral Muscle Segmentation and Breast Cancer Classification in Mammograms
 
 ## 1. Project Description
 
